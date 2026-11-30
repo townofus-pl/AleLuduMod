@@ -8,10 +8,9 @@ using UnityEngine;
 namespace AleLuduMod.Components;
 
 [RegisterInIl2Cpp]
-public class ShapeshifterMenuBehaviour : MonoBehaviour
+public class ShapeshifterMinigameBehaviour(IntPtr ptr) : MonoBehaviour(ptr)
 {
-    public ShapeshifterMenuBehaviour(IntPtr ptr) : base(ptr) { }
-    internal ShapeshifterMinigame shapeshifterMinigame = null!;
+    public ShapeshifterMinigame shapeshifterMinigame = null!;
 
     [HideFromIl2Cpp]
     public IEnumerable<ShapeshifterPanel> Targets => shapeshifterMinigame.potentialVictims.ToArray();

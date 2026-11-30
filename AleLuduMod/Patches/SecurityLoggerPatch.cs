@@ -6,7 +6,7 @@ namespace AleLuduMod.Patches;
 internal static class SecurityLoggerPatch
 {
     [HarmonyPatch(typeof(SecurityLogger), nameof(SecurityLogger.Awake))]
-    public static class SecurityLoggerAwakePatch
+    public static class SecurityLogger_Awake
     {
         public static void Postfix(SecurityLogger __instance)
         {
