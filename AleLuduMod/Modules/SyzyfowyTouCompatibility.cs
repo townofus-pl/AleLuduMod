@@ -46,7 +46,7 @@ public static class SyzyfowyTouCompatibility
         var harmony = new Harmony("aleludu.syzyfowytou.patch");
         foreach (var type in menuBegin)
         {
-            harmony.Patch(type, null, new HarmonyMethod(AccessTools.Method(typeof(MiraApiCompatibility), nameof(MiraApiCompatibility.BeginPostfix))));
+            harmony.Patch(type, null, new HarmonyMethod(AccessTools.Method(typeof(ShapeshifterMinigamePatch), nameof(ShapeshifterMinigamePatch.BeginPostfix))));
         }
 
         SyzyfowyTouIsLoaded = true;

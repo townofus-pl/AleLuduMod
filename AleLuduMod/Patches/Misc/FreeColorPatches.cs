@@ -1,6 +1,6 @@
 ﻿using HarmonyLib;
 
-namespace AleLuduMod.Patches;
+namespace AleLuduMod.Patches.Misc;
 
 internal static class FreeColorPatches
 {

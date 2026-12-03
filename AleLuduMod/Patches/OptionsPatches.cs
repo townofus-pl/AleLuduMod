@@ -11,8 +11,8 @@ namespace AleLuduMod.Patches;
 [HarmonyPatch]
 public static class OptionsPatches
 {
-    private static GameObject? popUp;
-    private static ToggleButtonBehaviour? buttonPrefab;
+    private static GameObject popUp = null!;
+    private static ToggleButtonBehaviour buttonPrefab = null!;
     private static Vector3? _origin;
 
     [HarmonyPatch(typeof(OptionsMenuBehaviour), nameof(OptionsMenuBehaviour.Start))]
@@ -94,12 +94,12 @@ public static class OptionsPatches
                 Object.DontDestroyOnLoad(popUp);
             }
 
-            refreshOptionsView();
+            RefreshOptionsView();
 
             __instance.Close();
         }));
     }
-    private static void refreshOptionsView()
+    private static void RefreshOptionsView()
     {
         popUp.gameObject.SetActive(false);
         popUp.gameObject.SetActive(true);

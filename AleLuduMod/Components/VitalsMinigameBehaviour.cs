@@ -8,10 +8,9 @@ using UnityEngine;
 namespace AleLuduMod.Components;
 
 [RegisterInIl2Cpp]
-public class VitalsHudBehaviour : MonoBehaviour
+public class VitalsMinigameBehaviour(IntPtr ptr) : MonoBehaviour(ptr)
 {
-    public VitalsHudBehaviour(IntPtr ptr) : base(ptr) { }
-    internal VitalsMinigame vitalsMinigame = null!;
+    public VitalsMinigame vitalsMinigame = null!;
 
     [HideFromIl2Cpp]
     public IEnumerable<VitalsPanel> Targets => vitalsMinigame.vitals.ToArray();

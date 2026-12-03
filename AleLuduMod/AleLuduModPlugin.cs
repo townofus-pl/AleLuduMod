@@ -37,6 +37,6 @@ public partial class AleLuduModPlugin : BasePlugin
 
         Harmony.PatchAll();
 
-        Utils.RemoveVanillaServer();
+        RemoveDefaultServer.RemoveVanillaServer();
     }
 }

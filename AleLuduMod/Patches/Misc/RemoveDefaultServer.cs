@@ -1,9 +1,16 @@
-﻿using System.Linq;
+﻿using HarmonyLib;
+using System.Linq;
 
-namespace AleLuduMod.Patches;
+namespace AleLuduMod.Patches.Misc;
 
-internal static class Utils
+internal static class RemoveDefaultServer
 {
+    [HarmonyPatch(typeof(MainMenuManager), nameof(MainMenuManager.Start))]
+    public static class RemoveVanillaServerPatch
+    {
+        public static void Postfix() => RemoveVanillaServer();
+    }
+
     public static void RemoveVanillaServer()
     {
         var sm = ServerManager.Instance;

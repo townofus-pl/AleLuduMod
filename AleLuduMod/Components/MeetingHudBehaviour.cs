@@ -8,10 +8,9 @@ using UnityEngine;
 namespace AleLuduMod.Components;
 
 [RegisterInIl2Cpp]
-public class MeetingHudBehaviour : MonoBehaviour
+public class MeetingHudBehaviour(IntPtr ptr) : MonoBehaviour(ptr)
 {
-    public MeetingHudBehaviour(IntPtr ptr) : base(ptr) { }
-    internal MeetingHud meetingHud = null!;
+    public MeetingHud meetingHud = null!;
 
     [HideFromIl2Cpp]
     public IEnumerable<PlayerVoteArea> Targets => meetingHud.playerStates.OrderBy(p => p.AmDead);
