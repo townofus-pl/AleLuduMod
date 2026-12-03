@@ -16,11 +16,6 @@ internal static class ShapeshifterMinigamePatch
         }
     }
 
-    private static float xStart = -0.8f;
-    private static float yStart = 2.15f;
-    private static float xOffset = 1.95f;
-    private static float yOffset = -0.65f;
-
     // It is used to patch CustomPlayerMenu.Begin in MiraAPI
     public static void BeginPostfix(dynamic __instance)
     {
@@ -38,8 +33,8 @@ internal static class ShapeshifterMinigamePatch
             var buttonTransform = panel.transform;
             buttonTransform.localScale *= 0.75f;
             buttonTransform.localPosition = new Vector3(
-                xStart + xOffset * col * 1.1f - 2.4f,
-                yStart + yOffset * row * 0.9255f - 0.65f,
+                -0.8f + 1.95f * col * 1.1f - 2.4f,
+                2.15f + -0.65f * row * 0.9255f - 0.65f,
                 buttonTransform.localPosition.z
             );
             i++;
