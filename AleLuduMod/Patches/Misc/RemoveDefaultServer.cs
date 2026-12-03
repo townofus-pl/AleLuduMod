@@ -15,10 +15,10 @@ internal static class RemoveDefaultServer
     {
         var sm = ServerManager.Instance;
         var curRegions = sm.AvailableRegions;
-        curRegions = curRegions.Where(region => !IsVanillaServer(region)).ToArray();
+        sm.AvailableRegions = curRegions.Where(region => !IsVanillaServer(region)).ToArray();
 
         var defaultRegion = ServerManager.DefaultRegions;
-        defaultRegion = defaultRegion.Where(region => !IsVanillaServer(region)).ToArray();
+        ServerManager.DefaultRegions = defaultRegion.Where(region => !IsVanillaServer(region)).ToArray();
 
         if (IsVanillaServer(sm.CurrentRegion))
         {
