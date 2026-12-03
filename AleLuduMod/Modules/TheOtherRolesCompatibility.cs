@@ -11,7 +11,7 @@ public static class TheOtherRolesCompatibility
 
     private static void InitTheOtherRoles()
     {
-        if (!IL2CPPChainloader.Instance.Plugins.TryGetValue(TheOtherRolesGuid, out var value)) return;
+        if (!IL2CPPChainloader.Instance.Plugins.TryGetValue(TheOtherRolesGuid, out _)) return;
 
         TheOtherRolesIsLoaded = true;
         Message("The Other Roles has successfully loaded!");

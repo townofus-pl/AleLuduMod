@@ -11,7 +11,7 @@ public static class AllTheRolesCompatibility
 
     private static void InitAllTheRoles()
     {
-        if (!IL2CPPChainloader.Instance.Plugins.TryGetValue(AllTheRolesGuid, out var value)) return;
+        if (!IL2CPPChainloader.Instance.Plugins.TryGetValue(AllTheRolesGuid, out _)) return;
 
         AllTheRolesIsLoaded = true;
         Message("All The Roles has successfully loaded!");

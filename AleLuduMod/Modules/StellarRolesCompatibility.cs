@@ -11,7 +11,7 @@ public static class StellarRolesCompatibility
 
     private static void InitStellarRoles()
     {
-        if (!IL2CPPChainloader.Instance.Plugins.TryGetValue(StellarRolesGuid, out var value)) return;
+        if (!IL2CPPChainloader.Instance.Plugins.TryGetValue(StellarRolesGuid, out _)) return;
 
         StellarRolesIsLoaded = true;
         Message("Stellar Roles has successfully loaded!");
