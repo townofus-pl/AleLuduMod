@@ -29,7 +29,7 @@ By default, official Innersloth regions are removed after the plugin is loaded. 
 
 | Mod Version | Among Us - Version | Downloads                                                                                       |
 |-------------|--------------------|-------------------------------------------------------------------------------------------------|
-| v1.3.0      | v19.0.0 - v19.1.0      | [Download](https://github.com/townofus-pl/AleLuduMod/releases/download/v1.3.0/AleLuduMod.dll)   |
+| v1.3.0      | v19.0.0 - v19.1.0  | [Download](https://github.com/townofus-pl/AleLuduMod/releases/download/v1.3.0/AleLuduMod.dll)   |
 | v1.2.3      | v17.0.0 - v19.0.0  | [Download](https://github.com/townofus-pl/AleLuduMod/releases/download/v1.2.3/AleLuduMod.dll)   |
 | v1.2.2      | v17.0.0 - v19.0.0  | [Download](https://github.com/townofus-pl/AleLuduMod/releases/download/v1.2.2/AleLuduMod.dll)   |
 | v1.2.1      | v17.0.0 - v19.0.0  | [Download](https://github.com/townofus-pl/AleLuduMod/releases/download/v1.2.1/AleLuduMod.dll)   |
