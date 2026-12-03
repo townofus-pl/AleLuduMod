@@ -29,12 +29,13 @@ By default, official Innersloth regions are removed after the plugin is loaded. 
 
 | Mod Version | Among Us - Version | Downloads                                                                                       |
 |-------------|--------------------|-------------------------------------------------------------------------------------------------|
-| v1.2.3      | v16.0.2 - v19.0.0  | [Download](https://github.com/townofus-pl/AleLuduMod/releases/download/v1.2.3/AleLuduMod.dll)   |
-| v1.2.2      | v16.0.2 - v19.0.0  | [Download](https://github.com/townofus-pl/AleLuduMod/releases/download/v1.2.2/AleLuduMod.dll)   |
-| v1.2.1      | v16.0.2 - v19.0.0  | [Download](https://github.com/townofus-pl/AleLuduMod/releases/download/v1.2.1/AleLuduMod.dll)   |
-| v1.2.0      | v16.0.2 - v18.0.0  | [Download](https://github.com/townofus-pl/AleLuduMod/releases/download/v1.2.0/AleLuduMod.dll)   |
-| v1.1.3      | v16.0.2 - v17.4.0  | [Download](https://github.com/townofus-pl/AleLuduMod/releases/download/v1.1.3/AleLuduMod.dll)   |
-| v1.1.2      | v16.0.2 - v17.2.2  | [Download](https://github.com/townofus-pl/AleLuduMod/releases/download/v1.1.2/AleLuduMod.dll)	 |
+| v1.3.0      | v19 - v19.1.0      | [Download](https://github.com/townofus-pl/AleLuduMod/releases/download/v1.3.0/AleLuduMod.dll)   |
+| v1.2.3      | v17.0.0 - v19.0.0  | [Download](https://github.com/townofus-pl/AleLuduMod/releases/download/v1.2.3/AleLuduMod.dll)   |
+| v1.2.2      | v17.0.0 - v19.0.0  | [Download](https://github.com/townofus-pl/AleLuduMod/releases/download/v1.2.2/AleLuduMod.dll)   |
+| v1.2.1      | v17.0.0 - v19.0.0  | [Download](https://github.com/townofus-pl/AleLuduMod/releases/download/v1.2.1/AleLuduMod.dll)   |
+| v1.2.0      | v17.0.0 - v18.0.0  | [Download](https://github.com/townofus-pl/AleLuduMod/releases/download/v1.2.0/AleLuduMod.dll)   |
+| v1.1.3      | v17.0.0 - v17.4.0  | [Download](https://github.com/townofus-pl/AleLuduMod/releases/download/v1.1.3/AleLuduMod.dll)   |
+| v1.1.2      | v17.0.0 - v17.2.2  | [Download](https://github.com/townofus-pl/AleLuduMod/releases/download/v1.1.2/AleLuduMod.dll)	 |
 
 ## Installation
 
@@ -73,6 +74,7 @@ AleLuduMod should be compatible with most mods that don't significantly alter in
 - [100-player-mod](https://github.com/andry08/100-player-mod) - original author of the CrowdedMod plugin (andry08)
 - [MiraAPI](https://github.com/All-Of-Us-Mods/MiraAPI) - code was used to patch ServerDropdown
 - [Overloaded](https://github.com/All-Of-Us-Mods/Overloaded) - code was used to improve the game creation menu (Better Capacity Feature)
+- [The Other Roles GMIA](https://github.com/GMIA-Nexus/TheOtherRolesGMIA) - code was used to allow users to select a region when entering the game code
 
 <div align="center">
 
