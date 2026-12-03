@@ -20,6 +20,8 @@ internal static class EnterCodeManagerPatch
     [HarmonyPostfix]
     public static void EnterCodeOnEnable(EnterCodeManager __instance)
     {
+        if (!AleLuduModConfig.EnterCodeSelectRegions.Value) return;
+
         if (SyzyfowyTouCompatibility.SyzyfowyTouIsLoaded || TheOtherRolesCompatibility.TheOtherRolesIsLoaded) return;
 
         var mainmenu = mainMenuMgr;
