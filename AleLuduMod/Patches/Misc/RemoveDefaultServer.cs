@@ -8,21 +8,18 @@ internal static class RemoveDefaultServer
     [HarmonyPatch(typeof(MainMenuManager), nameof(MainMenuManager.Start))]
     public static class RemoveVanillaServerPatch
     {
-        public static void Postfix() 
-        {
-            // Don't remove vanilla servers on mobile, as they are handled by Starlight
-            if (AleLuduModPlugin.IsMobile)
-            {
-                Message("Mobile platform detected, skipping vanilla server removal.");
-                return;
-            }
-
-            RemoveVanillaServer();
-        }
+        public static void Postfix() => RemoveVanillaServer();
     }
 
     public static void RemoveVanillaServer()
     {
+        // Don't remove vanilla servers on mobile, as they are handled by Starlight
+        if (AleLuduModPlugin.IsMobile)
+        {
+            Message("Mobile platform detected, skipping vanilla server removal.");
+            return;
+        }
+
         var sm = ServerManager.Instance;
         var curRegions = sm.AvailableRegions;
         sm.AvailableRegions = curRegions.Where(region => !IsVanillaServer(region)).ToArray();

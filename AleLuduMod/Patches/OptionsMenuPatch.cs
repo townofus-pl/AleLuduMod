@@ -14,7 +14,12 @@ public static class OptionsMenuPatch
     [HarmonyPatch(nameof(OptionsMenuBehaviour.Start))]
     public static void CreateButtons(OptionsMenuBehaviour __instance)
     {
-        var temp = GameObject.Find("Remap Controls").GetComponent<PassiveButton>();
+        var temp = GameObject.Find("Remap Controls")?.GetComponent<PassiveButton>();
+        if (temp == null)
+        {
+            Error("Failed to find Remap Controls button. Cannot create Force 4 Columns toggle button.");
+            return;
+        }
         var red = Color.red.ToTextColor();
         var green = Color.green.ToTextColor();
 
@@ -22,7 +27,7 @@ public static class OptionsMenuPatch
         toggleButton.gameObject.name = "AleLuduToggleButton";
         toggleButton.transform.localScale = new Vector3(1f, 1.2f, 1f);
         var rollover = toggleButton.GetComponent<ButtonRolloverHandler>();
-        rollover.OverColor = AleLuduModConfig.Force4Columns.Value ? Color.white : Color.white;
+        rollover.OverColor = Color.white;
         var text = toggleButton.GetComponentInChildren<TextMeshPro>();
         text.GetComponent<TextTranslatorTMP>()?.DestroyImmediate();
         text.text = $"Force 4 Columns: <b>{(AleLuduModConfig.Force4Columns.Value ? $"{green}On" : $"{red}Off")}</b>";
@@ -37,7 +42,7 @@ public static class OptionsMenuPatch
         {
             AleLuduModConfig.Force4Columns.Value = !AleLuduModConfig.Force4Columns.Value;
             toggleButton.GetComponentInChildren<TextMeshPro>().text = $"Force 4 Columns: <b>{(AleLuduModConfig.Force4Columns.Value ? $"{green}On" : $"{red}Off")}</b>";
-            toggleButton.GetComponent<ButtonRolloverHandler>().OverColor = AleLuduModConfig.Force4Columns.Value ? Color.white : Color.white;
+            toggleButton.GetComponent<ButtonRolloverHandler>().OverColor = Color.white;
         }));
     }
 }
