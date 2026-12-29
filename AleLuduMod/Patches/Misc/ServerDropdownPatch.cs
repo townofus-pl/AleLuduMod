@@ -1,5 +1,4 @@
 ﻿using HarmonyLib;
-using System;
 using System.Linq;
 using UnityEngine;
 using UnityEngine.Events;
@@ -12,11 +11,11 @@ public static class ServerDropdownPatch
 {
     public static bool Prepare()
     {
-        var method = AccessTools.Method(typeof(ServerDropdown), nameof(ServerDropdown.FillServerOptions));
-        var isPatched = Harmony.GetPatchInfo(method);
+        // Skips the patch if the plugin already patches ServerDropdown.FillServerOptions
+        var isPatched = Harmony.GetPatchInfo(typeof(ServerDropdown).GetMethod(nameof(ServerDropdown.FillServerOptions)));
         if (isPatched != null && isPatched.Owners.Count > 0) return false;
-        // On Android, Starlight handles this automatically
-        return !OperatingSystem.IsAndroid();
+        // Don't patch on mobile, as Starlight handles this automatically
+        return !AleLuduModPlugin.IsMobile;
     }
 
     private static bool RegionEquals(this IRegionInfo region, IRegionInfo other)

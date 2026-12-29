@@ -13,6 +13,13 @@ internal static class RemoveDefaultServer
 
     public static void RemoveVanillaServer()
     {
+        // Don't remove vanilla servers on mobile, as they are handled by Starlight
+        if (AleLuduModPlugin.IsMobile)
+        {
+            Message("Mobile platform detected, skipping vanilla server removal.");
+            return;
+        }
+
         var sm = ServerManager.Instance;
         var curRegions = sm.AvailableRegions;
         sm.AvailableRegions = curRegions.Where(region => !IsVanillaServer(region)).ToArray();
