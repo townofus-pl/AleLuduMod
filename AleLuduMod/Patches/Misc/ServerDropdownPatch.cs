@@ -12,7 +12,7 @@ public static class ServerDropdownPatch
     public static bool Prepare()
     {
         // Skips the patch if the plugin already patches ServerDropdown.FillServerOptions
-        var isPatched = Harmony.GetPatchInfo(typeof(ServerDropdown).GetMethod(nameof(ServerDropdown.FillServerOptions)));
+        var isPatched = Harmony.GetPatchInfo(AccessTools.Method(typeof(ServerDropdown), nameof(ServerDropdown.FillServerOptions)));
         if (isPatched != null && isPatched.Owners.Count > 0) return false;
         // Don't patch on mobile, as Starlight handles this automatically
         return !AleLuduModPlugin.IsMobile;
